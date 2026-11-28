@@ -3,5 +3,5 @@
   "semester": 2,
   "questionsPerTest": 50,
   "testDurationSeconds": 600,
-  "questionsPerRound": 40
+  "questionsPerRound": 30
 }
