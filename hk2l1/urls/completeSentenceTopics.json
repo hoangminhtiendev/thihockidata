@@ -2111,7 +2111,7 @@
         "sentence": "c_l_ur",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l1/photos/colour.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l1/audios/colour.mp3",
-        "answer": "oo",
+        "answer": "o,o",
         "hint": "colour: màu sắc"
       },
       {
@@ -2135,7 +2135,7 @@
         "sentence": "bro_h_r",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l1/photos/brother.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l1/audios/brother.mp3",
-        "answer": "te",
+        "answer": "t,e",
         "hint": "brother: anh/em trai"
       },
       {
@@ -2502,7 +2502,7 @@
         "sentence": "s_ste_",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l1/photos/sister.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l1/audios/sister.mp3",
-        "answer": "ir",
+        "answer": "i,r",
         "hint": "sister: chị/em gái"
       },
       {
@@ -2950,7 +2950,7 @@
         "sentence": "r_bbi_",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l1/photos/rabbit.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l1/audios/rabbit.mp3",
-        "answer": "at",
+        "answer": "a,t",
         "hint": "rabbit: con thỏ"
       },
       {
@@ -3261,7 +3261,7 @@
         "sentence": "noo_le_",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l1/photos/noodles.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l1/audios/noodles.mp3",
-        "answer": "ds",
+        "answer": "d,s",
         "hint": "noodles: mì"
       },
       {
@@ -4524,7 +4524,7 @@
         "sentence": "el_p_ant",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l1/photos/elephant.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l1/audios/elephant.mp3",
-        "answer": "eh",
+        "answer": "e,h",
         "hint": "elephant: con voi"
       },
       {
@@ -4548,7 +4548,7 @@
         "sentence": "m_n_ey",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l1/photos/monkey.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l1/audios/monkey.mp3",
-        "answer": "ok",
+        "answer": "o,k",
         "hint": "monkey: con khỉ"
       },
       {
@@ -4564,7 +4564,7 @@
         "sentence": "chi_ke_",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l1/photos/chicken.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l1/audios/chicken.mp3",
-        "answer": "cn",
+        "answer": "c,n",
         "hint": "chicken: thịt gà"
       },
       {

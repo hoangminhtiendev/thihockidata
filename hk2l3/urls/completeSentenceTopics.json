@@ -225,7 +225,7 @@
         "sentence": "ei_ht_en",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/eighteen.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/eighteen.mp3",
-        "answer": "ge",
+        "answer": "g,e",
         "hint": "eighteen: mười tám"
       },
       {
@@ -257,7 +257,7 @@
         "sentence": "f_urt_en",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/fourteen.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/fourteen.mp3",
-        "answer": "oe",
+        "answer": "o,e",
         "hint": "fourteen: mười bốn"
       },
       {
@@ -297,7 +297,7 @@
         "sentence": "gran_moth_r",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/grandmother.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/grandmother.mp3",
-        "answer": "de",
+        "answer": "d,e",
         "hint": "grandmother: bà"
       },
       {
@@ -337,7 +337,7 @@
         "sentence": "c_u_in",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/cousin.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/cousin.mp3",
-        "answer": "os",
+        "answer": "o,s",
         "hint": "cousin: anh/chị/em họ"
       },
       {
@@ -361,7 +361,7 @@
         "sentence": "f_fte_n",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/fifteen.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/fifteen.mp3",
-        "answer": "ie",
+        "answer": "i,e",
         "hint": "fifteen: mười lăm"
       },
       {
@@ -377,7 +377,7 @@
         "sentence": "u_cl_",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/uncle.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/uncle.mp3",
-        "answer": "ne",
+        "answer": "n,e",
         "hint": "uncle: chú/bác/cậu"
       },
       {
@@ -817,7 +817,7 @@
         "sentence": "grand_o_her",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/grandmother.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/grandmother.mp3",
-        "answer": "mt",
+        "answer": "m,t",
         "hint": "grandmother: bà"
       },
       {
@@ -841,7 +841,7 @@
         "sentence": "gra_df_ther",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/grandfather.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/grandfather.mp3",
-        "answer": "na",
+        "answer": "n,a",
         "hint": "grandfather: ông"
       },
       {
@@ -897,7 +897,7 @@
         "sentence": "vi_lag_",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/village.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/village.mp3",
-        "answer": "le",
+        "answer": "l,e",
         "hint": "village: ngôi làng"
       },
       {
@@ -1472,7 +1472,7 @@
         "sentence": "p_pi_",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/pupil.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/pupil.mp3",
-        "answer": "ul",
+        "answer": "u,l",
         "hint": "pupil: học sinh"
       },
       {
@@ -1488,7 +1488,7 @@
         "sentence": "p_p_l",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/pupil.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/pupil.mp3",
-        "answer": "ui",
+        "answer": "u,i",
         "hint": "pupil: học sinh"
       },
       {
@@ -1504,7 +1504,7 @@
         "sentence": "ar_is_",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/artist.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/artist.mp3",
-        "answer": "tt",
+        "answer": "t,t",
         "hint": "artist: họa sĩ"
       },
       {
@@ -1512,7 +1512,7 @@
         "sentence": "doc_o_",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/doctor.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/doctor.mp3",
-        "answer": "tr",
+        "answer": "t,r",
         "hint": "doctor: bác sĩ"
       },
       {
@@ -1560,7 +1560,7 @@
         "sentence": "p_lo_",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/pilot.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/pilot.mp3",
-        "answer": "it",
+        "answer": "i,t",
         "hint": "pilot: phi công"
       },
       {
@@ -2024,7 +2024,7 @@
         "sentence": "s_or_",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/short.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/short.mp3",
-        "answer": "ht",
+        "answer": "h,t",
         "hint": "short: thấp"
       },
       {
@@ -2032,7 +2032,7 @@
         "sentence": "h_spit_l",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/hospital.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/hospital.mp3",
-        "answer": "oa",
+        "answer": "o,a",
         "hint": "hospital: bệnh viện"
       },
       {
@@ -2048,7 +2048,7 @@
         "sentence": "fire_ight_r",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/firefighter.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/firefighter.mp3",
-        "answer": "fe",
+        "answer": "f,e",
         "hint": "firefighter: lính cứu hỏa"
       },
       {
@@ -2056,7 +2056,7 @@
         "sentence": "nu_s_",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/nurse.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/nurse.mp3",
-        "answer": "re",
+        "answer": "r,e",
         "hint": "nurse: y tá"
       },
       {
@@ -2072,7 +2072,7 @@
         "sentence": "g_andmothe_",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/grandmother.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/grandmother.mp3",
-        "answer": "rr",
+        "answer": "r,r",
         "hint": "grandmother: bà"
       },
       {
@@ -2104,7 +2104,7 @@
         "sentence": "t_apo_",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/teapot.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/teapot.mp3",
-        "answer": "et",
+        "answer": "e,t",
         "hint": "teapot: ấm trà"
       },
       {
@@ -2647,7 +2647,7 @@
         "sentence": "mi_ro_",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/mirror.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/mirror.mp3",
-        "answer": "rr",
+        "answer": "r,r",
         "hint": "mirror: cái gương"
       },
       {
@@ -2703,7 +2703,7 @@
         "sentence": "fr_d_e",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/fridge.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/fridge.mp3",
-        "answer": "ig",
+        "answer": "i,g",
         "hint": "fridge: tủ lạnh"
       },
       {
@@ -2711,7 +2711,7 @@
         "sentence": "bathr_o_",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/bathroom.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/bathroom.mp3",
-        "answer": "om",
+        "answer": "o,m",
         "hint": "bathroom: phòng tắm"
       },
       {
@@ -2743,7 +2743,7 @@
         "sentence": "bed_o_m",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/bedroom.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/bedroom.mp3",
-        "answer": "ro",
+        "answer": "r,o",
         "hint": "bedroom: phòng ngủ"
       },
       {
@@ -2751,7 +2751,7 @@
         "sentence": "m_rr_r",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/mirror.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/mirror.mp3",
-        "answer": "io",
+        "answer": "i,o",
         "hint": "mirror: cái gương"
       },
       {
@@ -2759,7 +2759,7 @@
         "sentence": "ta_l_",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/table.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/table.mp3",
-        "answer": "be",
+        "answer": "b,e",
         "hint": "table: cái bàn"
       },
       {
@@ -2807,7 +2807,7 @@
         "sentence": "k_tch_n",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/kitchen.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/kitchen.mp3",
-        "answer": "ie",
+        "answer": "i,e",
         "hint": "kitchen: nhà bếp"
       },
       {
@@ -3231,7 +3231,7 @@
         "sentence": "six_e_n",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/sixteen.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/sixteen.mp3",
-        "answer": "te",
+        "answer": "t,e",
         "hint": "sixteen: mười sáu"
       },
       {
@@ -3263,7 +3263,7 @@
         "sentence": "s_o_s",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/shoes.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/shoes.mp3",
-        "answer": "he",
+        "answer": "h,e",
         "hint": "shoes: đôi giày"
       },
       {
@@ -3279,7 +3279,7 @@
         "sentence": "ho_pi_al",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/hospital.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/hospital.mp3",
-        "answer": "st",
+        "answer": "s,t",
         "hint": "hospital: bệnh viện"
       },
       {
@@ -3287,7 +3287,7 @@
         "sentence": "t_er_",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/there.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/there.mp3",
-        "answer": "he",
+        "answer": "h,e",
         "hint": "there: ở kia"
       },
       {
@@ -3854,7 +3854,7 @@
         "sentence": "p_l_ow",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/pillow.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/pillow.mp3",
-        "answer": "il",
+        "answer": "i,l",
         "hint": "pillow: cái gối"
       },
       {
@@ -3878,7 +3878,7 @@
         "sentence": "w_n_ow",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/window.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/window.mp3",
-        "answer": "id",
+        "answer": "i,d",
         "hint": "window: cửa sổ"
       },
       {
@@ -3886,7 +3886,7 @@
         "sentence": "bedr_o_",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/bedroom.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/bedroom.mp3",
-        "answer": "om",
+        "answer": "o,m",
         "hint": "bedroom: phòng ngủ"
       },
       {
@@ -3942,7 +3942,7 @@
         "sentence": "c_m_uter",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/computer.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/computer.mp3",
-        "answer": "op",
+        "answer": "o,p",
         "hint": "computer: máy tính"
       },
       {
@@ -3950,7 +3950,7 @@
         "sentence": "s_el_",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/shelf.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/shelf.mp3",
-        "answer": "hf",
+        "answer": "h,f",
         "hint": "shelf: cái kệ"
       },
       {
@@ -3998,7 +3998,7 @@
         "sentence": "cu_ta_n",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/curtain.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/curtain.mp3",
-        "answer": "ri",
+        "answer": "r,i",
         "hint": "curtain: rèm cửa"
       },
       {
@@ -4006,7 +4006,7 @@
         "sentence": "p_ste_",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/poster.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/poster.mp3",
-        "answer": "or",
+        "answer": "o,r",
         "hint": "poster: tấm áp phích"
       },
       {
@@ -4022,7 +4022,7 @@
         "sentence": "po_te_",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/poster.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/poster.mp3",
-        "answer": "sr",
+        "answer": "s,r",
         "hint": "poster: tấm áp phích"
       },
       {
@@ -4438,7 +4438,7 @@
         "sentence": "poli_ema_",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/policeman.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/policeman.mp3",
-        "answer": "cn",
+        "answer": "c,n",
         "hint": "policeman: chú cảnh sát"
       },
       {
@@ -4446,7 +4446,7 @@
         "sentence": "resta_ra_t",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/restaurant.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/restaurant.mp3",
-        "answer": "un",
+        "answer": "u,n",
         "hint": "restaurant: nhà hàng"
       },
       {
@@ -4486,7 +4486,7 @@
         "sentence": "tea_o_",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/teapot.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/teapot.mp3",
-        "answer": "pt",
+        "answer": "p,t",
         "hint": "teapot: ấm trà"
       },
       {
@@ -4502,7 +4502,7 @@
         "sentence": "s_xtee_",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/sixteen.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/sixteen.mp3",
-        "answer": "in",
+        "answer": "i,n",
         "hint": "sixteen: mười sáu"
       },
       {
@@ -4518,7 +4518,7 @@
         "sentence": "h_u_e",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/house.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/house.mp3",
-        "answer": "os",
+        "answer": "o,s",
         "hint": "house: ngôi nhà"
       },
       {
@@ -5085,7 +5085,7 @@
         "sentence": "p_t_to",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/potato.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/potato.mp3",
-        "answer": "oa",
+        "answer": "o,a",
         "hint": "potato: củ khoai tây"
       },
       {
@@ -5141,7 +5141,7 @@
         "sentence": "b_nana_",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/bananas.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/bananas.mp3",
-        "answer": "as",
+        "answer": "a,s",
         "hint": "bananas: quả chuối"
       },
       {
@@ -5149,7 +5149,7 @@
         "sentence": "gr_pe_",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/grapes.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/grapes.mp3",
-        "answer": "as",
+        "answer": "a,s",
         "hint": "grapes: quả nho"
       },
       {
@@ -5165,7 +5165,7 @@
         "sentence": "s_ndw_ch",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/sandwich.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/sandwich.mp3",
-        "answer": "ai",
+        "answer": "a,i",
         "hint": "sandwich: bánh sandwich"
       },
       {
@@ -5173,7 +5173,7 @@
         "sentence": "dr_n_",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/drink.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/drink.mp3",
-        "answer": "ik",
+        "answer": "i,k",
         "hint": "drink: uống"
       },
       {
@@ -5197,7 +5197,7 @@
         "sentence": "ap_l_s",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/apples.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/apples.mp3",
-        "answer": "pe",
+        "answer": "p,e",
         "hint": "apples: quả táo"
       },
       {
@@ -5213,7 +5213,7 @@
         "sentence": "w_t_r",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/water.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/water.mp3",
-        "answer": "ae",
+        "answer": "a,e",
         "hint": "water: nước"
       },
       {
@@ -5637,7 +5637,7 @@
         "sentence": "c_usi_",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/cousin.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/cousin.mp3",
-        "answer": "on",
+        "answer": "o,n",
         "hint": "cousin: anh/chị/em họ"
       },
       {
@@ -5645,7 +5645,7 @@
         "sentence": "d_i_er",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/driver.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/driver.mp3",
-        "answer": "rv",
+        "answer": "r,v",
         "hint": "driver: tài xế"
       },
       {
@@ -5669,7 +5669,7 @@
         "sentence": "sh_r_",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/short.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/short.mp3",
-        "answer": "ot",
+        "answer": "o,t",
         "hint": "short: thấp"
       },
       {
@@ -5717,7 +5717,7 @@
         "sentence": "nine_e_n",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/nineteen.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/nineteen.mp3",
-        "answer": "te",
+        "answer": "t,e",
         "hint": "nineteen: mười chín"
       },
       {
@@ -6196,7 +6196,7 @@
         "sentence": "r_bb_t",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/rabbit.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/rabbit.mp3",
-        "answer": "ai",
+        "answer": "a,i",
         "hint": "rabbit: con thỏ"
       },
       {
@@ -6228,7 +6228,7 @@
         "sentence": "h_ms_er",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/hamster.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/hamster.mp3",
-        "answer": "at",
+        "answer": "a,t",
         "hint": "hamster: chuột hamster"
       },
       {
@@ -6276,7 +6276,7 @@
         "sentence": "pa_ro_",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/parrot.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/parrot.mp3",
-        "answer": "rt",
+        "answer": "r,t",
         "hint": "parrot: con vẹt"
       },
       {
@@ -6284,7 +6284,7 @@
         "sentence": "t_rtl_",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/turtle.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/turtle.mp3",
-        "answer": "ue",
+        "answer": "u,e",
         "hint": "turtle: con rùa"
       },
       {
@@ -6300,7 +6300,7 @@
         "sentence": "k_tt_n",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/kitten.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/kitten.mp3",
-        "answer": "ie",
+        "answer": "i,e",
         "hint": "kitten: mèo con"
       },
       {
@@ -6308,7 +6308,7 @@
         "sentence": "go_dfi_h",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/goldfish.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/goldfish.mp3",
-        "answer": "ls",
+        "answer": "l,s",
         "hint": "goldfish: con cá vàng"
       },
       {
@@ -6356,7 +6356,7 @@
         "sentence": "tu_t_e",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/turtle.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/turtle.mp3",
-        "answer": "rl",
+        "answer": "r,l",
         "hint": "turtle: con rùa"
       },
       {
@@ -6868,7 +6868,7 @@
         "sentence": "c_rr_t",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/carrot.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/carrot.mp3",
-        "answer": "ao",
+        "answer": "a,o",
         "hint": "carrot: củ cà rốt"
       },
       {
@@ -6876,7 +6876,7 @@
         "sentence": "to_a_o",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/tomato.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/tomato.mp3",
-        "answer": "mt",
+        "answer": "m,t",
         "hint": "tomato: quả cà chua"
       },
       {
@@ -6900,7 +6900,7 @@
         "sentence": "b_th_oom",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/bathroom.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/bathroom.mp3",
-        "answer": "ar",
+        "answer": "a,r",
         "hint": "bathroom: phòng tắm"
       },
       {
@@ -6924,7 +6924,7 @@
         "sentence": "c_a_r",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/chair.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/chair.mp3",
-        "answer": "hi",
+        "answer": "h,i",
         "hint": "chair: cái ghế"
       },
       {
@@ -7603,7 +7603,7 @@
         "sentence": "s_atebo_rd",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/skateboard.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/skateboard.mp3",
-        "answer": "ka",
+        "answer": "k,a",
         "hint": "skateboard: ván trượt"
       },
       {
@@ -7611,7 +7611,7 @@
         "sentence": "ba_lo_n",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/balloon.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/balloon.mp3",
-        "answer": "lo",
+        "answer": "l,o",
         "hint": "balloon: quả bóng bay"
       },
       {
@@ -8059,7 +8059,7 @@
         "sentence": "ha_burge_",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/hamburger.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/hamburger.mp3",
-        "answer": "mr",
+        "answer": "m,r",
         "hint": "hamburger: bánh hăm-bơ-gơ"
       },
       {
@@ -8682,7 +8682,7 @@
         "sentence": "re_di_g",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/reading.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/reading.mp3",
-        "answer": "an",
+        "answer": "a,n",
         "hint": "reading: đọc sách"
       },
       {
@@ -8706,7 +8706,7 @@
         "sentence": "si_gin_",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/singing.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/singing.mp3",
-        "answer": "ng",
+        "answer": "n,g",
         "hint": "singing: hát"
       },
       {
@@ -8730,7 +8730,7 @@
         "sentence": "cl_a_ing",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/cleaning.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/cleaning.mp3",
-        "answer": "en",
+        "answer": "e,n",
         "hint": "cleaning: lau dọn"
       },
       {
@@ -8746,7 +8746,7 @@
         "sentence": "co_ki_g",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/cooking.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/cooking.mp3",
-        "answer": "on",
+        "answer": "o,n",
         "hint": "cooking: nấu ăn"
       },
       {
@@ -8778,7 +8778,7 @@
         "sentence": "rea_in_",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/reading.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/reading.mp3",
-        "answer": "dg",
+        "answer": "d,g",
         "hint": "reading: đọc sách"
       },
       {
@@ -8810,7 +8810,7 @@
         "sentence": "jum_i_g",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/jumping.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/jumping.mp3",
-        "answer": "pn",
+        "answer": "p,n",
         "hint": "jumping: nhảy"
       },
       {
@@ -9266,7 +9266,7 @@
         "sentence": "c_ai_",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/chair.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/chair.mp3",
-        "answer": "hr",
+        "answer": "h,r",
         "hint": "chair: cái ghế"
       },
       {
@@ -9282,7 +9282,7 @@
         "sentence": "eig_te_n",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/eighteen.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/eighteen.mp3",
-        "answer": "he",
+        "answer": "h,e",
         "hint": "eighteen: mười tám"
       },
       {
@@ -9314,7 +9314,7 @@
         "sentence": "fa_t_ry",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/factory.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/factory.mp3",
-        "answer": "co",
+        "answer": "c,o",
         "hint": "factory: nhà máy"
       },
       {
@@ -9881,7 +9881,7 @@
         "sentence": "c_ou_y",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/cloudy.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/cloudy.mp3",
-        "answer": "ld",
+        "answer": "l,d",
         "hint": "cloudy: có mây"
       },
       {
@@ -9897,7 +9897,7 @@
         "sentence": "wal_i_g",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/walking.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/walking.mp3",
-        "answer": "kn",
+        "answer": "k,n",
         "hint": "walking: đi bộ"
       },
       {
@@ -9929,7 +9929,7 @@
         "sentence": "b_nc_",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/bench.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/bench.mp3",
-        "answer": "eh",
+        "answer": "e,h",
         "hint": "bench: ghế dài"
       },
       {
@@ -10033,7 +10033,7 @@
         "sentence": "w_n_y",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/windy.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/windy.mp3",
-        "answer": "id",
+        "answer": "i,d",
         "hint": "windy: có gió"
       },
       {
@@ -10505,7 +10505,7 @@
         "sentence": "te_c_er",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/teacher.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/teacher.mp3",
-        "answer": "ah",
+        "answer": "a,h",
         "hint": "teacher: giáo viên"
       },
       {
@@ -10529,7 +10529,7 @@
         "sentence": "br_t_er",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/brother.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/brother.mp3",
-        "answer": "oh",
+        "answer": "o,h",
         "hint": "brother: anh/em trai"
       },
       {
@@ -10561,7 +10561,7 @@
         "sentence": "s_s_er",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/sister.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/sister.mp3",
-        "answer": "it",
+        "answer": "i,t",
         "hint": "sister: chị/em gái"
       },
       {
@@ -11040,7 +11040,7 @@
         "sentence": "w_lki_g",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/walking.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/walking.mp3",
-        "answer": "an",
+        "answer": "a,n",
         "hint": "walking: đi bộ"
       },
       {
@@ -11080,7 +11080,7 @@
         "sentence": "kang_r_o",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/kangaroo.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/kangaroo.mp3",
-        "answer": "ao",
+        "answer": "a,o",
         "hint": "kangaroo: chuột túi"
       },
       {
@@ -11096,7 +11096,7 @@
         "sentence": "k_ng_roo",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/kangaroo.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/kangaroo.mp3",
-        "answer": "aa",
+        "answer": "a,a",
         "hint": "kangaroo: chuột túi"
       },
       {
@@ -11120,7 +11120,7 @@
         "sentence": "sw_ngin_",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/swinging.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/swinging.mp3",
-        "answer": "ig",
+        "answer": "i,g",
         "hint": "swinging: đu cành"
       },
       {
@@ -11128,7 +11128,7 @@
         "sentence": "g_ra_fe",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/giraffe.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/giraffe.mp3",
-        "answer": "if",
+        "answer": "i,f",
         "hint": "giraffe: hươu cao cổ"
       },
       {
@@ -11136,7 +11136,7 @@
         "sentence": "cl_m_ing",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/climbing.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/climbing.mp3",
-        "answer": "ib",
+        "answer": "i,b",
         "hint": "climbing: leo trèo"
       },
       {
@@ -11144,7 +11144,7 @@
         "sentence": "cou_tin_",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/counting.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/counting.mp3",
-        "answer": "ng",
+        "answer": "n,g",
         "hint": "counting: đếm"
       },
       {
@@ -11160,7 +11160,7 @@
         "sentence": "s_in_ing",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/swinging.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/swinging.mp3",
-        "answer": "wg",
+        "answer": "w,g",
         "hint": "swinging: đu cành"
       },
       {
@@ -11168,7 +11168,7 @@
         "sentence": "gir_ff_",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/giraffe.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/giraffe.mp3",
-        "answer": "ae",
+        "answer": "a,e",
         "hint": "giraffe: hươu cao cổ"
       },
       {
@@ -11184,7 +11184,7 @@
         "sentence": "hi_p_",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/hippo.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/hippo.mp3",
-        "answer": "po",
+        "answer": "p,o",
         "hint": "hippo: hà mã"
       },
       {
@@ -11192,7 +11192,7 @@
         "sentence": "m_nk_y",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/monkey.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/monkey.mp3",
-        "answer": "oe",
+        "answer": "o,e",
         "hint": "monkey: con khỉ"
       },
       {
@@ -11200,7 +11200,7 @@
         "sentence": "d_n_ing",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/dancing.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/dancing.mp3",
-        "answer": "ac",
+        "answer": "a,c",
         "hint": "dancing: nhảy múa"
       },
       {
@@ -11672,7 +11672,7 @@
         "sentence": "b_ot_er",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/brother.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/brother.mp3",
-        "answer": "rh",
+        "answer": "r,h",
         "hint": "brother: anh/em trai"
       },
       {
@@ -11680,7 +11680,7 @@
         "sentence": "h_rs_",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/horse.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/horse.mp3",
-        "answer": "oe",
+        "answer": "o,e",
         "hint": "horse: con ngựa"
       },
       {
@@ -11688,7 +11688,7 @@
         "sentence": "m_nke_",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/monkey.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/monkey.mp3",
-        "answer": "oy",
+        "answer": "o,y",
         "hint": "monkey: con khỉ"
       },
       {
@@ -11720,7 +11720,7 @@
         "sentence": "d_l_hin",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/dolphin.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/dolphin.mp3",
-        "answer": "op",
+        "answer": "o,p",
         "hint": "dolphin: cá heo"
       },
       {
@@ -11728,7 +11728,7 @@
         "sentence": "da_c_ng",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/dancing.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/dancing.mp3",
-        "answer": "ni",
+        "answer": "n,i",
         "hint": "dancing: nhảy múa"
       },
       {
@@ -11752,7 +11752,7 @@
         "sentence": "t_m_to",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/tomato.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/tomato.mp3",
-        "answer": "oa",
+        "answer": "o,a",
         "hint": "tomato: quả cà chua"
       },
       {
@@ -11768,7 +11768,7 @@
         "sentence": "w_lkin_",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/photos/walking.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l3/audios/walking.mp3",
-        "answer": "ag",
+        "answer": "a,g",
         "hint": "walking: đi bộ"
       },
       {

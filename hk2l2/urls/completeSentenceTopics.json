@@ -25,7 +25,7 @@
         "sentence": "yo_u_t",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l2/photos/yogurt.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l2/audios/yogurt.mp3",
-        "answer": "gr",
+        "answer": "g,r",
         "hint": "yogurt: sữa chua"
       },
       {
@@ -521,7 +521,7 @@
         "sentence": "s_uar_",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l2/photos/square.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l2/audios/square.mp3",
-        "answer": "qe",
+        "answer": "q,e",
         "hint": "square: hình vuông"
       },
       {
@@ -1639,7 +1639,7 @@
         "sentence": "s_i_ing",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l2/photos/sliding.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l2/audios/sliding.mp3",
-        "answer": "ld",
+        "answer": "l,d",
         "hint": "sliding: đang trượt"
       },
       {
@@ -2934,7 +2934,7 @@
         "sentence": "fl_i_g",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l2/photos/flying.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l2/audios/flying.mp3",
-        "answer": "yn",
+        "answer": "y,n",
         "hint": "flying: đang thả (diều)"
       },
       {
@@ -3245,7 +3245,7 @@
         "sentence": "nu_be_",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l2/photos/number.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l2/audios/number.mp3",
-        "answer": "mr",
+        "answer": "m,r",
         "hint": "number: con số"
       },
       {
@@ -3269,7 +3269,7 @@
         "sentence": "f_ur_een",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l2/photos/fourteen.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l2/audios/fourteen.mp3",
-        "answer": "ot",
+        "answer": "o,t",
         "hint": "fourteen: mười bốn"
       },
       {
@@ -3301,7 +3301,7 @@
         "sentence": "th_r_een",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l2/photos/thirteen.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l2/audios/thirteen.mp3",
-        "answer": "it",
+        "answer": "i,t",
         "hint": "thirteen: mười ba"
       },
       {
@@ -3717,7 +3717,7 @@
         "sentence": "e_e_en",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l2/photos/eleven.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l2/audios/eleven.mp3",
-        "answer": "lv",
+        "answer": "l,v",
         "hint": "eleven: mười một"
       },
       {
@@ -3765,7 +3765,7 @@
         "sentence": "p_pcor_",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l2/photos/popcorn.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l2/audios/popcorn.mp3",
-        "answer": "on",
+        "answer": "o,n",
         "hint": "popcorn: bỏng ngô"
       },
       {
@@ -4052,7 +4052,7 @@
         "sentence": "nin_tee_",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l2/photos/nineteen.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l2/audios/nineteen.mp3",
-        "answer": "en",
+        "answer": "e,n",
         "hint": "nineteen: mười chín"
       },
       {
@@ -4092,7 +4092,7 @@
         "sentence": "gr_ndmo_her",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l2/photos/grandmother.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l2/audios/grandmother.mp3",
-        "answer": "at",
+        "answer": "a,t",
         "hint": "grandmother: bà"
       },
       {
@@ -4132,7 +4132,7 @@
         "sentence": "e_ghte_n",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l2/photos/eighteen.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l2/audios/eighteen.mp3",
-        "answer": "ie",
+        "answer": "i,e",
         "hint": "eighteen: mười tám"
       },
       {
@@ -4859,7 +4859,7 @@
         "sentence": "sh_r_s",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l2/photos/shorts.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l2/audios/shorts.mp3",
-        "answer": "ot",
+        "answer": "o,t",
         "hint": "shorts: quần soóc"
       },
       {
@@ -5658,7 +5658,7 @@
         "sentence": "blan_e_",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l2/photos/blanket.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l2/audios/blanket.mp3",
-        "answer": "kt",
+        "answer": "k,t",
         "hint": "blanket: cái chăn"
       },
       {
@@ -6154,7 +6154,7 @@
         "sentence": "fa_il_",
         "imageUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l2/photos/family.png",
         "audioUrl": "https://hoangminhtiendev.github.io/thihockidata/hk2l2/audios/family.mp3",
-        "answer": "my",
+        "answer": "m,y",
         "hint": "family: gia đình"
       },
       {

@@ -9,7 +9,7 @@
         "sentence": "fr_en_",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "id",
+        "answer": "i,d",
         "hint": "friend: bạn"
       },
       {
@@ -33,7 +33,7 @@
         "sentence": "a_ai_",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "gn",
+        "answer": "g,n",
         "hint": "again: lại, nữa"
       },
       {
@@ -41,7 +41,7 @@
         "sentence": "fr_en_ly",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "id",
+        "answer": "i,d",
         "hint": "friendly: thân thiện"
       },
       {
@@ -57,7 +57,7 @@
         "sentence": "ag_i_",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "an",
+        "answer": "a,n",
         "hint": "again: lại, nữa"
       },
       {
@@ -65,7 +65,7 @@
         "sentence": "fr_endl_",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "iy",
+        "answer": "i,y",
         "hint": "friendly: thân thiện"
       },
       {
@@ -81,7 +81,7 @@
         "sentence": "a_a_n",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "gi",
+        "answer": "g,i",
         "hint": "again: lại, nữa"
       },
       {
@@ -105,7 +105,7 @@
         "sentence": "frien_l_",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "dy",
+        "answer": "d,y",
         "hint": "friendly: thân thiện"
       },
       {
@@ -809,7 +809,7 @@
         "sentence": "r_inb_w",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "ao",
+        "answer": "a,o",
         "hint": "rainbow: cầu vồng"
       },
       {
@@ -849,7 +849,7 @@
         "sentence": "be_r_om",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "do",
+        "answer": "d,o",
         "hint": "bedroom: phòng ngủ"
       },
       {
@@ -905,7 +905,7 @@
         "sentence": "no_eb_ok",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "to",
+        "answer": "t,o",
         "hint": "notebook: quyển vở"
       },
       {
@@ -1216,7 +1216,7 @@
         "sentence": "fif_e_n",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "te",
+        "answer": "t,e",
         "hint": "fifteen: mười lăm"
       },
       {
@@ -1272,7 +1272,7 @@
         "sentence": "t_irt_",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "hy",
+        "answer": "h,y",
         "hint": "thirty: ba mươi"
       },
       {
@@ -1344,7 +1344,7 @@
         "sentence": "br_a_",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "ek",
+        "answer": "e,k",
         "hint": "break: giờ nghỉ"
       },
       {
@@ -1360,7 +1360,7 @@
         "sentence": "b_ea_",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "rk",
+        "answer": "r,k",
         "hint": "break: giờ nghỉ"
       },
       {
@@ -1400,7 +1400,7 @@
         "sentence": "th_r_y",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "it",
+        "answer": "i,t",
         "hint": "thirty: ba mươi"
       },
       {
@@ -1408,7 +1408,7 @@
         "sentence": "fif_ee_",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "tn",
+        "answer": "t,n",
         "hint": "fifteen: mười lăm"
       },
       {
@@ -2048,7 +2048,7 @@
         "sentence": "g_andmot_er",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "rh",
+        "answer": "r,h",
         "hint": "grandmother: bà"
       },
       {
@@ -2064,7 +2064,7 @@
         "sentence": "kit_he_",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "cn",
+        "answer": "c,n",
         "hint": "kitchen: nhà bếp"
       },
       {
@@ -2072,7 +2072,7 @@
         "sentence": "f_t_er",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "ah",
+        "answer": "a,h",
         "hint": "father: bố"
       },
       {
@@ -2423,7 +2423,7 @@
         "sentence": "w_e_end",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "ek",
+        "answer": "e,k",
         "hint": "weekend: cuối tuần"
       },
       {
@@ -2479,7 +2479,7 @@
         "sentence": "we_k_nd",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "ee",
+        "answer": "e,e",
         "hint": "weekend: cuối tuần"
       },
       {
@@ -2487,7 +2487,7 @@
         "sentence": "t_d_y",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "oa",
+        "answer": "o,a",
         "hint": "today: hôm nay"
       },
       {
@@ -2535,7 +2535,7 @@
         "sentence": "w_ek_nd",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "ee",
+        "answer": "e,e",
         "hint": "weekend: cuối tuần"
       },
       {
@@ -2543,7 +2543,7 @@
         "sentence": "w_eke_d",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "en",
+        "answer": "e,n",
         "hint": "weekend: cuối tuần"
       },
       {
@@ -2551,7 +2551,7 @@
         "sentence": "t_da_",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "oy",
+        "answer": "o,y",
         "hint": "today: hôm nay"
       },
       {
@@ -2567,7 +2567,7 @@
         "sentence": "week_n_",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "ed",
+        "answer": "e,d",
         "hint": "weekend: cuối tuần"
       },
       {
@@ -2591,7 +2591,7 @@
         "sentence": "we_ken_",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "ed",
+        "answer": "e,d",
         "hint": "weekend: cuối tuần"
       },
       {
@@ -2615,7 +2615,7 @@
         "sentence": "to_a_",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "dy",
+        "answer": "d,y",
         "hint": "today: hôm nay"
       },
       {
@@ -3271,7 +3271,7 @@
         "sentence": "g_and_ather",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "rf",
+        "answer": "r,f",
         "hint": "grandfather: ông"
       },
       {
@@ -3279,7 +3279,7 @@
         "sentence": "c_ai_",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "hr",
+        "answer": "h,r",
         "hint": "chair: cái ghế"
       },
       {
@@ -3303,7 +3303,7 @@
         "sentence": "t_a_n",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "ri",
+        "answer": "r,i",
         "hint": "train: tàu hỏa"
       },
       {
@@ -3654,7 +3654,7 @@
         "sentence": "lemo_ad_",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "ne",
+        "answer": "n,e",
         "hint": "lemonade: nước chanh"
       },
       {
@@ -3678,7 +3678,7 @@
         "sentence": "lem_na_e",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "od",
+        "answer": "o,d",
         "hint": "lemonade: nước chanh"
       },
       {
@@ -3710,7 +3710,7 @@
         "sentence": "j_i_e",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "uc",
+        "answer": "u,c",
         "hint": "juice: nước ép"
       },
       {
@@ -3718,7 +3718,7 @@
         "sentence": "b_rth_ay",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "id",
+        "answer": "i,d",
         "hint": "birthday: sinh nhật"
       },
       {
@@ -3734,7 +3734,7 @@
         "sentence": "d_in_",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "rk",
+        "answer": "r,k",
         "hint": "drink: uống"
       },
       {
@@ -3750,7 +3750,7 @@
         "sentence": "ch_p_",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "is",
+        "answer": "i,s",
         "hint": "chips: khoai tây chiên"
       },
       {
@@ -3790,7 +3790,7 @@
         "sentence": "c_i_s",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "hp",
+        "answer": "h,p",
         "hint": "chips: khoai tây chiên"
       },
       {
@@ -3798,7 +3798,7 @@
         "sentence": "p_r_y",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "at",
+        "answer": "a,t",
         "hint": "party: bữa tiệc"
       },
       {
@@ -3822,7 +3822,7 @@
         "sentence": "b_r_hday",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "it",
+        "answer": "i,t",
         "hint": "birthday: sinh nhật"
       },
       {
@@ -4430,7 +4430,7 @@
         "sentence": "p_pc_rn",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "oo",
+        "answer": "o,o",
         "hint": "popcorn: bỏng ngô"
       },
       {
@@ -4462,7 +4462,7 @@
         "sentence": "ro_o_",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "bt",
+        "answer": "b,t",
         "hint": "robot: con rô-bốt"
       },
       {
@@ -4470,7 +4470,7 @@
         "sentence": "wa_e_",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "tr",
+        "answer": "t,r",
         "hint": "water: nước"
       },
       {
@@ -4494,7 +4494,7 @@
         "sentence": "bro_h_r",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "te",
+        "answer": "t,e",
         "hint": "brother: anh/em trai"
       },
       {
@@ -4502,7 +4502,7 @@
         "sentence": "pu_i_",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "pl",
+        "answer": "p,l",
         "hint": "pupil: học sinh"
       },
       {
@@ -4925,7 +4925,7 @@
         "sentence": "da_c_",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "ne",
+        "answer": "n,e",
         "hint": "dance: nhảy múa"
       },
       {
@@ -5013,7 +5013,7 @@
         "sentence": "j_ic_",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "ue",
+        "answer": "u,e",
         "hint": "juice: nước ép"
       },
       {
@@ -5725,7 +5725,7 @@
         "sentence": "ri_e_",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "vr",
+        "answer": "v,r",
         "hint": "river: dòng sông"
       },
       {
@@ -6044,7 +6044,7 @@
         "sentence": "sc_o_l",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "ho",
+        "answer": "h,o",
         "hint": "school: trường học"
       },
       {
@@ -6092,7 +6092,7 @@
         "sentence": "s_h_ol",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "co",
+        "answer": "c,o",
         "hint": "school: trường học"
       },
       {
@@ -6116,7 +6116,7 @@
         "sentence": "play_r_und",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "go",
+        "answer": "g,o",
         "hint": "playground: sân chơi"
       },
       {
@@ -6140,7 +6140,7 @@
         "sentence": "li_ra_y",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "br",
+        "answer": "b,r",
         "hint": "library: thư viện"
       },
       {
@@ -6148,7 +6148,7 @@
         "sentence": "v_ll_ge",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "ia",
+        "answer": "i,a",
         "hint": "village: ngôi làng"
       },
       {
@@ -6156,7 +6156,7 @@
         "sentence": "l_brar_",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "iy",
+        "answer": "i,y",
         "hint": "library: thư viện"
       },
       {
@@ -6220,7 +6220,7 @@
         "sentence": "co_ntr_side",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "uy",
+        "answer": "u,y",
         "hint": "countryside: vùng quê"
       },
       {
@@ -6236,7 +6236,7 @@
         "sentence": "moun_ain_",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "ts",
+        "answer": "t,s",
         "hint": "mountains: vùng núi"
       },
       {
@@ -6892,7 +6892,7 @@
         "sentence": "t_r_le",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "ut",
+        "answer": "u,t",
         "hint": "turtle: con rùa"
       },
       {
@@ -6908,7 +6908,7 @@
         "sentence": "d_i_k",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "rn",
+        "answer": "r,n",
         "hint": "drink: uống"
       },
       {
@@ -6916,7 +6916,7 @@
         "sentence": "wee_en_",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "kd",
+        "answer": "k,d",
         "hint": "weekend: cuối tuần"
       },
       {
@@ -6924,7 +6924,7 @@
         "sentence": "g_ldfis_",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "oh",
+        "answer": "o,h",
         "hint": "goldfish: con cá vàng"
       },
       {
@@ -7251,7 +7251,7 @@
         "sentence": "pl_ygrou_d",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "an",
+        "answer": "a,n",
         "hint": "playground: sân chơi"
       },
       {
@@ -7387,7 +7387,7 @@
         "sentence": "timet_b_e",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "al",
+        "answer": "a,l",
         "hint": "timetable: thời khóa biểu"
       },
       {
@@ -7411,7 +7411,7 @@
         "sentence": "pla_g_ound",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "yr",
+        "answer": "y,r",
         "hint": "playground: sân chơi"
       },
       {
@@ -7435,7 +7435,7 @@
         "sentence": "s_ie_ce",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "cn",
+        "answer": "c,n",
         "hint": "science: môn Khoa học"
       },
       {
@@ -8107,7 +8107,7 @@
         "sentence": "n_od_es",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "ol",
+        "answer": "o,l",
         "hint": "noodles: mì"
       },
       {
@@ -8131,7 +8131,7 @@
         "sentence": "bro_he_",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "tr",
+        "answer": "t,r",
         "hint": "brother: anh/em trai"
       },
       {
@@ -8474,7 +8474,7 @@
         "sentence": "ma_h_",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "ts",
+        "answer": "t,s",
         "hint": "maths: môn Toán"
       },
       {
@@ -8490,7 +8490,7 @@
         "sentence": "m_si_",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "uc",
+        "answer": "u,c",
         "hint": "music: môn Âm nhạc"
       },
       {
@@ -8506,7 +8506,7 @@
         "sentence": "su_je_t",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "bc",
+        "answer": "b,c",
         "hint": "subject: môn học"
       },
       {
@@ -8522,7 +8522,7 @@
         "sentence": "be_au_e",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "cs",
+        "answer": "c,s",
         "hint": "because: bởi vì"
       },
       {
@@ -8546,7 +8546,7 @@
         "sentence": "p_i_ter",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "an",
+        "answer": "a,n",
         "hint": "painter: họa sĩ"
       },
       {
@@ -8610,7 +8610,7 @@
         "sentence": "b_c_use",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "ea",
+        "answer": "e,a",
         "hint": "because: bởi vì"
       },
       {
@@ -8634,7 +8634,7 @@
         "sentence": "m_s_c",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "ui",
+        "answer": "u,i",
         "hint": "music: môn Âm nhạc"
       },
       {
@@ -8650,7 +8650,7 @@
         "sentence": "sub_e_t",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "jc",
+        "answer": "j,c",
         "hint": "subject: môn học"
       },
       {
@@ -9298,7 +9298,7 @@
         "sentence": "b_t_room",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "ah",
+        "answer": "a,h",
         "hint": "bathroom: phòng tắm"
       },
       {
@@ -9314,7 +9314,7 @@
         "sentence": "b_ca_se",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "eu",
+        "answer": "e,u",
         "hint": "because: bởi vì"
       },
       {
@@ -9673,7 +9673,7 @@
         "sentence": "dif_er_nt",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "fe",
+        "answer": "f,e",
         "hint": "different: khác nhau"
       },
       {
@@ -9681,7 +9681,7 @@
         "sentence": "v_lleyb_ll",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "oa",
+        "answer": "o,a",
         "hint": "volleyball: bóng chuyền"
       },
       {
@@ -9689,7 +9689,7 @@
         "sentence": "v_lley_all",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "ob",
+        "answer": "o,b",
         "hint": "volleyball: bóng chuyền"
       },
       {
@@ -9705,7 +9705,7 @@
         "sentence": "badm_n_on",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "it",
+        "answer": "i,t",
         "hint": "badminton: cầu lông"
       },
       {
@@ -9713,7 +9713,7 @@
         "sentence": "t_n_is",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "en",
+        "answer": "e,n",
         "hint": "tennis: quần vợt"
       },
       {
@@ -9721,7 +9721,7 @@
         "sentence": "p_ctur_",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "ie",
+        "answer": "i,e",
         "hint": "picture: bức ảnh, bức tranh"
       },
       {
@@ -9769,7 +9769,7 @@
         "sentence": "vo_le_ball",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "ly",
+        "answer": "l,y",
         "hint": "volleyball: bóng chuyền"
       },
       {
@@ -9777,7 +9777,7 @@
         "sentence": "vo_leybal_",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "ll",
+        "answer": "l,l",
         "hint": "volleyball: bóng chuyền"
       },
       {
@@ -9801,7 +9801,7 @@
         "sentence": "r_nn_ng",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "ui",
+        "answer": "u,i",
         "hint": "running: chạy bộ"
       },
       {
@@ -9809,7 +9809,7 @@
         "sentence": "ba_mint_n",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "do",
+        "answer": "d,o",
         "hint": "badminton: cầu lông"
       },
       {
@@ -9825,7 +9825,7 @@
         "sentence": "voll_yb_ll",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "ea",
+        "answer": "e,a",
         "hint": "volleyball: bóng chuyền"
       },
       {
@@ -10473,7 +10473,7 @@
         "sentence": "no_ebo_k",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "to",
+        "answer": "t,o",
         "hint": "notebook: quyển vở"
       },
       {
@@ -10489,7 +10489,7 @@
         "sentence": "fa_h_r",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "te",
+        "answer": "t,e",
         "hint": "father: bố"
       },
       {
@@ -10529,7 +10529,7 @@
         "sentence": "b_na_a",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "an",
+        "answer": "a,n",
         "hint": "banana: quả chuối"
       },
       {
@@ -10561,7 +10561,7 @@
         "sentence": "b_o_her",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "rt",
+        "answer": "r,t",
         "hint": "brother: anh/em trai"
       },
       {
@@ -10960,7 +10960,7 @@
         "sentence": "volleyb_l_",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "al",
+        "answer": "a,l",
         "hint": "volleyball: bóng chuyền"
       },
       {
@@ -10984,7 +10984,7 @@
         "sentence": "h_lpfu_",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "el",
+        "answer": "e,l",
         "hint": "helpful: hay giúp đỡ"
       },
       {
@@ -11008,7 +11008,7 @@
         "sentence": "vol_ey_all",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "lb",
+        "answer": "l,b",
         "hint": "volleyball: bóng chuyền"
       },
       {
@@ -11032,7 +11032,7 @@
         "sentence": "sc_enc_",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "ie",
+        "answer": "i,e",
         "hint": "science: môn Khoa học"
       },
       {
@@ -11672,7 +11672,7 @@
         "sentence": "pe_pl_",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "oe",
+        "answer": "o,e",
         "hint": "people: người dân"
       },
       {
@@ -11720,7 +11720,7 @@
         "sentence": "h_lid_y",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "oa",
+        "answer": "o,a",
         "hint": "holiday: kỳ nghỉ"
       },
       {
@@ -11728,7 +11728,7 @@
         "sentence": "popc_r_",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "on",
+        "answer": "o,n",
         "hint": "popcorn: bỏng ngô"
       },
       {
@@ -11736,7 +11736,7 @@
         "sentence": "g_ape_",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "rs",
+        "answer": "r,s",
         "hint": "grapes: nho"
       },
       {
@@ -11744,7 +11744,7 @@
         "sentence": "runn_n_",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "ig",
+        "answer": "i,g",
         "hint": "running: chạy bộ"
       },
       {
@@ -11752,7 +11752,7 @@
         "sentence": "t_uc_",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "rk",
+        "answer": "r,k",
         "hint": "truck: xe tải"
       },
       {
@@ -11760,7 +11760,7 @@
         "sentence": "ho_ida_",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "ly",
+        "answer": "l,y",
         "hint": "holiday: kỳ nghỉ"
       },
       {
@@ -11768,7 +11768,7 @@
         "sentence": "e_as_r",
         "imageUrl": "",
         "audioUrl": "",
-        "answer": "re",
+        "answer": "r,e",
         "hint": "eraser: cục tẩy"
       },
       {
